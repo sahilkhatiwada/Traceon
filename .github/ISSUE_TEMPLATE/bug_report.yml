@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible defect
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include credentials, personal data, or unredacted production traces.
+  - type: input
+    id: version
+    attributes:
+      label: Package and Node.js versions
+      placeholder: traceon x.y.z; Node.js 22.x
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized reproduction
+    validations:
+      required: true
