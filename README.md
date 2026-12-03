@@ -7,8 +7,8 @@ Lightweight, security-conscious HTTP request tracing for Node.js and Express.
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-blue)](https://www.typescriptlang.org/)
 
-> **Release status:** The source is under active development. Install from npm only after
-> a version has been published; this repository is not a promise that a release is available.
+> **Release status:** Traceon is publicly released and ready to use. Install it with
+> `npm install @lognix/traceon`.
 
 ## Features
 
