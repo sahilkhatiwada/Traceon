@@ -1,6 +1,6 @@
 {
   "name": "@lognix/traceon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight, security-conscious HTTP request tracing for Node.js applications.",
   "license": "MIT",
   "repository": {
