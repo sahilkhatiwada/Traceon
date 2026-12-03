@@ -274,6 +274,8 @@ security issues. The GitHub repository URLs are set to
 [`sahilkhatiwada/traceon`](https://github.com/sahilkhatiwada/traceon); create that
 repository and enable private vulnerability reporting before release.
 
+For the repository layout and internal event flow, see the [codebase guide](CODEBASE.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
