@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 
-const esm = await import("traceon");
+const esm = await import("@lognix/traceon");
 const require = createRequire(import.meta.url);
-const commonjs = require("traceon");
+const commonjs = require("@lognix/traceon");
 const requiredExports = [
   "apiTrace",
   "createRequestId",

@@ -2,8 +2,8 @@
 
 Lightweight, security-conscious HTTP request tracing for Node.js and Express.
 
-[![npm version](https://img.shields.io/npm/v/traceon)](https://www.npmjs.com/package/traceon)
-[![npm downloads](https://img.shields.io/npm/dm/traceon)](https://www.npmjs.com/package/traceon)
+[![npm version](https://img.shields.io/npm/v/%40lognix%2Ftraceon)](https://www.npmjs.com/package/@lognix/traceon)
+[![npm downloads](https://img.shields.io/npm/dm/%40lognix%2Ftraceon)](https://www.npmjs.com/package/@lognix/traceon)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-blue)](https://www.typescriptlang.org/)
 
@@ -31,13 +31,13 @@ dependency; install it in your application. No request or response objects are p
 ## Installation
 
 ```sh
-npm install traceon express
+npm install @lognix/traceon express
 ```
 
 For Express 4 applications:
 
 ```sh
-npm install traceon express@^4.18
+npm install @lognix/traceon express@^4.18
 ```
 
 TypeScript applications also need the Express type definitions:
@@ -50,7 +50,7 @@ npm install --save-dev @types/express
 
 ```ts
 import express from "express";
-import { apiTrace } from "traceon";
+import { apiTrace } from "@lognix/traceon";
 
 const app = express();
 
@@ -195,7 +195,7 @@ apply appropriate access controls, retention limits, and logging policies to dow
 The standalone helper returns a redacted safe copy:
 
 ```ts
-import { redact } from "traceon";
+import { redact } from "@lognix/traceon";
 
 const safePayload = redact(
   { password: "private", profile: { accessToken: "private", displayName: "Ada" } },
@@ -209,7 +209,7 @@ Custom loggers receive a plain `TraceEvent`, not Express request/response object
 return a promise; the middleware does not wait for it before continuing the response.
 
 ```ts
-import { apiTrace } from "traceon";
+import { apiTrace } from "@lognix/traceon";
 
 app.use(
   apiTrace({

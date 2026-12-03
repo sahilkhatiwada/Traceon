@@ -1,5 +1,5 @@
 import express from "express";
-import { apiTrace } from "traceon";
+import { apiTrace } from "@lognix/traceon";
 
 const app = express();
 app.use(express.json());

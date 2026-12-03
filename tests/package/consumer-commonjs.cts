@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-require-imports -- exercises CommonJS type resolution */
-import traceon = require("traceon");
+import traceon = require("@lognix/traceon");
 import type { Request } from "express";
 
 traceon.apiTrace();

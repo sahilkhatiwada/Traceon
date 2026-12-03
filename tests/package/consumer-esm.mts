@@ -1,4 +1,4 @@
-import { apiTrace, createRequestId, redact } from "traceon";
+import { apiTrace, createRequestId, redact } from "@lognix/traceon";
 import type { Request } from "express";
 
 apiTrace();
